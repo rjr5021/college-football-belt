@@ -1,20 +1,20 @@
 {
-  "game_key": "Baylor|Iowa State|2026-11-07",
+  "game_key": "BYU|Cincinnati|2026-11-28",
   "game": {
-    "id": 401856853,
-    "team": "Baylor",
-    "opponent": "Iowa State",
-    "date": "2026-11-07",
-    "raw_date": "2026-11-07T17:00:00.000Z",
+    "id": 401856876,
+    "team": "BYU",
+    "opponent": "Cincinnati",
+    "date": "2026-11-28",
+    "raw_date": "2026-11-28T20:30:00.000Z",
     "neutral": false,
     "is_home": true,
     "start_time_tbd": false,
-    "venue_name": "McLane Stadium"
+    "venue_name": "LaVell Edwards Stadium"
   },
-  "kickoff_posted": true,
-  "halftime_posted": true,
+  "kickoff_posted": false,
+  "halftime_posted": false,
   "final_posted": false,
   "final_tweet_id": null,
-  "last_holder_score": 42,
-  "last_opp_score": 31
+  "last_holder_score": 20,
+  "last_opp_score": 10
 }
