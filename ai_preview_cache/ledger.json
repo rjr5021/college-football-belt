@@ -200,5 +200,22 @@
     "predicted_score": "BYU 28, Cincinnati 17",
     "generated": "2026-11-21",
     "line": null
+  },
+  {
+    "key": "BYU|Indiana|2026-12-18",
+    "holder": "BYU",
+    "opponent": "Indiana",
+    "date": "2026-12-18",
+    "is_home": true,
+    "neutral": false,
+    "predicted_winner": "BYU",
+    "predicted_score": "BYU 31, Indiana 24",
+    "generated": "2026-12-06",
+    "line": {
+      "provider": "DraftKings",
+      "holder_spread": 1.5,
+      "formatted_spread": "Indiana -1.5",
+      "over_under": 43.5
+    }
   }
 ]

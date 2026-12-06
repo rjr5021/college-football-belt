@@ -1,1 +1,21 @@
-null
+{
+  "id": 401874295,
+  "team": "BYU",
+  "opponent": "Indiana",
+  "is_home": true,
+  "neutral": false,
+  "date": "2026-12-18",
+  "raw_date": "2026-12-19T01:00:00.000Z",
+  "start_time_tbd": false,
+  "season": 2026,
+  "week": 1,
+  "season_type": "postseason",
+  "venue_name": "LaVell Edwards Stadium",
+  "venue_city": "Provo",
+  "venue_state": "UT",
+  "venue_lat": 40.2575347,
+  "venue_lon": -111.6545247,
+  "tv": "ESPN",
+  "stream": null,
+  "watch": "ESPN"
+}

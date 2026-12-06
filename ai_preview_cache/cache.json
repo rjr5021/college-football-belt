@@ -1,20 +1,22 @@
 {
-  "key": "BYU|Cincinnati|2026-11-28",
-  "generated": "2026-11-21",
+  "key": "BYU|Indiana|2026-12-18",
+  "generated": "2026-12-06",
   "preview": {
-    "overview": "BYU brings the College Football Belt to LaVell Edwards Stadium to face Cincinnati in a matchup that will crown a new champion if the Bearcats can pull off an upset. The belt has been held by the Cougars since they beat UCF 39-31, and Cincinnati will need to break through on the road to claim it.",
+    "overview": "BYU brings the lineal belt to Provo against Indiana in a matchup between two teams riding strong recent form.",
     "key_matchups": [
-      "BYU's ability to protect the ball after scoring 31 and 28 points in their last two wins versus Cincinnati's defense that held Colorado to 35 and Texas Tech to 24",
-      "Cincinnati's offensive consistency on the road, where they've struggled significantly (losses to Iowa State, Houston, and Utah) compared to their home performance",
-      "BYU's resilience following back-to-back losses to Utah and UCF versus Cincinnati's need to string together consecutive wins"
+      "BYU's offensive consistency against Indiana's defensive showing: BYU scored 42, 31, 28, 27 points in four of their last five games while Indiana allowed 21, 14, 27, 13, 16 points respectively",
+      "Indiana's recent road test at Washington (L 24-27) versus BYU's home-field advantage in Provo",
+      "Ball security and turnover battle, given Indiana's varied scoring margins (W 31-21, W 41-14, L 24-27, W 27-13, W 23-16)"
     ],
-    "betting_angles": "BYU owns a 4-0 all-time series advantage and has won the last two meetings convincingly, including a 26-14 victory just last year. Cincinnati has shown serious road struggles, losing three of their last four away games while BYU has demonstrated the ability to win close contests at home (31-29 vs Kansas, 27-20 vs Arizona State). The Bearcats' recent form is inconsistent with two wins sandwiched around three losses, while BYU has shown more stability despite their recent setbacks.",
+    "betting_angles": "BYU has won four of its last five games with an average output around 28-31 points, while Indiana has also won four of five but with lower point totals averaging the 20s. Indiana's one loss came on the road at Washington by 3 points, suggesting vulnerability away from home, though BYU's recent loss to Utah at 20-28 shows the belt holder can be beaten by quality opponents.",
     "predicted_winner": "BYU",
-    "predicted_score": "BYU 28, Cincinnati 17",
-    "prediction_writeup": "BYU's home-field advantage and clear historical dominance over Cincinnati make the Cougars the logical choice to retain the belt. The Bearcats have been plagued by road inconsistency, losing decisively at Iowa State (13-41) and Houston (24-31), and Cincinnati hasn't shown the offensive firepower to keep pace with BYU's recent scoring outputs. While BYU stumbled against Utah and UCF, their ability to win tight games at home and their 4-0 series record against Cincinnati suggests they'll find a way to execute when the belt is on the line. Cincinnati's defense has had moments but will face a BYU offense that put up 31 and 28 points in their last two victories.",
+    "predicted_score": "BYU 31, Indiana 24",
+    "prediction_writeup": "BYU's home-field advantage and recent offensive consistency make them the slight favorite to retain the belt. The Cougars have scored at least 27 points in four of their last five outings and have only one loss in that span, to Utah. Indiana showed resilience with wins over UCLA (31-21), Purdue (41-14), USC (27-13), and Minnesota (23-16), but their loss at Washington by 3 points suggests they can be vulnerable on the road. The 1979 head-to-head, where Indiana won 38-37, is ancient history in college football terms, and current form favors BYU keeping the belt in this matchup.",
     "factcheck": {
-      "attempts": 1,
-      "dropped": []
+      "attempts": 2,
+      "dropped": [
+        "50"
+      ]
     }
   }
 }
