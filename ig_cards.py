@@ -65,7 +65,7 @@ BELT_RISK_PATH = os.path.join(HERE, "belt_data", "belt_risk.json")
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/college-football"
 
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
-CAPTION_MODELS = ["claude-sonnet-4-5", "claude-haiku-4-5-20251001"]
+CAPTION_MODELS = ["claude-sonnet-5-5", "claude-haiku-4-5-20251001"]
 
 W, H = 1080, 1350
 
