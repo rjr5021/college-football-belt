@@ -51,6 +51,7 @@ on:
 
 permissions:
   contents: write   # needed to commit social_cache/x_live_state.json as it posts
+  issues: write     # post_to_instagram.py opens an issue when the Instagram token needs attention
 
 concurrency:
   group: live-belt-game

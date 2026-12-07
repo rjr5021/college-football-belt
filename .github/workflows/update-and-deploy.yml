@@ -276,6 +276,7 @@ permissions:
   contents: write   # needed to commit historical_data/ updates back to main
   pages: write
   id-token: write
+  issues: write     # post_to_instagram.py opens an issue when the Instagram token needs attention
 
 concurrency:
   group: pages
