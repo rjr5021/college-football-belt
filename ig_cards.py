@@ -65,7 +65,7 @@ BELT_RISK_PATH = os.path.join(HERE, "belt_data", "belt_risk.json")
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/college-football"
 
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
-CAPTION_MODELS = ["claude-sonnet-5-5", "claude-haiku-4-5-20251001"]
+CAPTION_MODELS = ["claude-sonnet-5-5", "claude-haiku-5-5"]
 
 W, H = 1080, 1350
 
@@ -732,7 +732,8 @@ Rules:
 - The note: a bold first sentence of at most 45 characters, then at most 120 more characters. Together they must fit two lines of a card.
 
 Reply with JSON only: {{"caption": "...", "note_bold": "...", "note_rest": "..."}}"""
-    body = {"max_tokens": 1500, "messages": [{"role": "user", "content": prompt}]}
+    body = {"max_tokens": 4000, "output_config": {"effort": "low"},   # 5.5 models think first; thinking counts toward max_tokens
+            "messages": [{"role": "user", "content": prompt}]}
     for model in CAPTION_MODELS:
         body["model"] = model
         try:

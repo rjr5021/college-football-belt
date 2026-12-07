@@ -35,7 +35,7 @@ OUT_DIR = "belt_data"
 CACHE_DIR = "recap_cache"
 CACHE_PATH = os.path.join(CACHE_DIR, "recaps.json")
 API_URL = "https://api.anthropic.com/v1/messages"
-MODEL = "claude-haiku-4-5-20251001"  # cheap + fast; change here to use a different model
+MODEL = "claude-haiku-5-5"  # cheap + fast; change here to use a different model (was claude-haiku-4-5-20251001)
 MAX_TOKENS = 800
 SAVE_EVERY = 10  # persist the cache to disk this often during a big backfill
 
@@ -121,6 +121,10 @@ def call_claude(prompt, api_key, retries=4):
     body = json.dumps({
         "model": MODEL,
         "max_tokens": MAX_TOKENS,
+        # Haiku 5.5 thinks before answering by default, and thinking counts
+        # toward max_tokens -- off here, so the short budget all goes to the
+        # answer (same behaviour as Haiku 4.5).
+        "thinking": {"type": "disabled"},
         "messages": [{"role": "user", "content": prompt}],
     }).encode()
     req = urllib.request.Request(
@@ -137,7 +141,7 @@ def call_claude(prompt, api_key, retries=4):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 resp = json.loads(r.read().decode())
-            return "".join(block.get("text", "") for block in resp.get("content", []))
+            return "".join(block.get("text", "") for block in resp.get("content", []) if block.get("type") == "text")
         except urllib.error.HTTPError as e:
             if e.code in (429, 529) and attempt < retries:
                 print(f"  {e.code} from the Claude API, waiting {delay}s "
