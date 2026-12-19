@@ -1,22 +1,20 @@
 {
-  "key": "BYU|Indiana|2026-12-18",
-  "generated": "2026-12-06",
+  "key": "BYU|Georgia|2027-01-01",
+  "generated": "2026-12-19",
   "preview": {
-    "overview": "BYU brings the lineal belt to Provo against Indiana in a matchup between two teams riding strong recent form.",
+    "overview": "BYU enters as the current holder of The College Football Belt, and a win for Georgia would take the belt by beating the holder on the field. The game is a neutral-site meeting on January 1, 2027, with no committee or poll deciding who keeps the belt.",
     "key_matchups": [
-      "BYU's offensive consistency against Indiana's defensive showing: BYU scored 42, 31, 28, 27 points in four of their last five games while Indiana allowed 21, 14, 27, 13, 16 points respectively",
-      "Indiana's recent road test at Washington (L 24-27) versus BYU's home-field advantage in Provo",
-      "Ball security and turnover battle, given Indiana's varied scoring margins (W 31-21, W 41-14, L 24-27, W 27-13, W 23-16)"
+      "BYU's offense after a 20-28 loss at Utah versus a Georgia defense that has allowed 0 points in a 63-0 win over Georgia Tech",
+      "Georgia's rushing and scoring rhythm, shown by a 48-21 win over Missouri and a 42-7 road win at Ole Miss, against BYU's recent pattern of 31-21, 42-10, and 28-7 wins",
+      "Which team handles the pressure of a title-style game, given BYU's 31-29 road win at Kansas and Georgia's 34-6 road win at South Carolina"
     ],
-    "betting_angles": "BYU has won four of its last five games with an average output around 28-31 points, while Indiana has also won four of five but with lower point totals averaging the 20s. Indiana's one loss came on the road at Washington by 3 points, suggesting vulnerability away from home, though BYU's recent loss to Utah at 20-28 shows the belt holder can be beaten by quality opponents.",
-    "predicted_winner": "BYU",
-    "predicted_score": "BYU 31, Indiana 24",
-    "prediction_writeup": "BYU's home-field advantage and recent offensive consistency make them the slight favorite to retain the belt. The Cougars have scored at least 27 points in four of their last five outings and have only one loss in that span, to Utah. Indiana showed resilience with wins over UCLA (31-21), Purdue (41-14), USC (27-13), and Minnesota (23-16), but their loss at Washington by 3 points suggests they can be vulnerable on the road. The 1979 head-to-head, where Indiana won 38-37, is ancient history in college football terms, and current form favors BYU keeping the belt in this matchup.",
+    "betting_angles": "Georgia has outscored its last five opponents by a wide margin in several games, including 63-0 and 48-21, while BYU's most recent result was a 20-28 loss at Utah. The only prior meeting, a 17-14 Georgia win in 1982, gives the all-time series as BYU 0, Georgia 1. These numbers point to Georgia's form being stronger, though a single old meeting is a thin sample.",
+    "predicted_winner": "Georgia",
+    "predicted_score": "BYU 14, Georgia 24",
+    "prediction_writeup": "Georgia's last five results are all wins, including 63-0 over Georgia Tech and 42-7 at Ole Miss, which shows a team playing at a high level. BYU has won four of its last five, but the one loss came on the road at Utah by 20-28 and the team has not shown the same margin of dominance. The only prior meeting went to Georgia 17-14 in 1982, so the head-to-head history leans the same way. This is an editorial call for fun, not betting advice.",
     "factcheck": {
       "attempts": 2,
-      "dropped": [
-        "50"
-      ]
+      "dropped": []
     }
   }
 }

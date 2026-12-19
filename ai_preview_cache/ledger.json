@@ -217,5 +217,22 @@
       "formatted_spread": "Indiana -1.5",
       "over_under": 43.5
     }
+  },
+  {
+    "key": "BYU|Georgia|2027-01-01",
+    "holder": "BYU",
+    "opponent": "Georgia",
+    "date": "2027-01-01",
+    "is_home": false,
+    "neutral": true,
+    "predicted_winner": "Georgia",
+    "predicted_score": "BYU 14, Georgia 24",
+    "generated": "2026-12-19",
+    "line": {
+      "provider": "DraftKings",
+      "holder_spread": 17.5,
+      "formatted_spread": "Georgia -17.5",
+      "over_under": 48.5
+    }
   }
 ]
