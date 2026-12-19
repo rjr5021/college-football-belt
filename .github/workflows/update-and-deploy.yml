@@ -389,8 +389,11 @@ jobs:
               git pull --rebase origin main || { git rebase --abort; git pull --rebase -X theirs origin main; }
               sleep 5
             done
-            git fetch -q origin main
-            if [ -n "$(git log origin/main..HEAD --oneline)" ]; then
+            # A slow or dropped connection here (2026-12-18, mid-game: the push had already
+            # landed, then this fetch timed out after 5 min) must not fail the step --
+            # that skipped the deploy. It's only a check, so bound it and carry on.
+            timeout 60 git fetch -q origin main || echo "::warning::Couldn't re-check the remote after pushing; deploying anyway."
+            if [ -n "$(git log origin/main..HEAD --oneline 2>/dev/null)" ]; then
               echo "::warning::Could not push the cache commit after 5 attempts; deploying anyway (the next run will redo it)."
             fi
           fi
