@@ -1,20 +1,20 @@
 {
-  "game_key": "BYU|Cincinnati|2026-11-28",
+  "game_key": "BYU|Indiana|2026-12-18",
   "game": {
-    "id": 401856876,
+    "id": 401874295,
     "team": "BYU",
-    "opponent": "Cincinnati",
-    "date": "2026-11-28",
-    "raw_date": "2026-11-28T20:30:00.000Z",
+    "opponent": "Indiana",
+    "date": "2026-12-18",
+    "raw_date": "2026-12-19T01:00:00.000Z",
     "neutral": false,
     "is_home": true,
     "start_time_tbd": false,
     "venue_name": "LaVell Edwards Stadium"
   },
-  "kickoff_posted": false,
+  "kickoff_posted": true,
   "halftime_posted": false,
   "final_posted": false,
   "final_tweet_id": null,
-  "last_holder_score": 42,
-  "last_opp_score": 10
+  "last_holder_score": 7,
+  "last_opp_score": 0
 }
