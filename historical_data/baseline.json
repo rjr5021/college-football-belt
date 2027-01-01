@@ -1,5 +1,5 @@
 {
-  "live_start_year": 2025,
+  "live_start_year": 2026,
   "historical_belt_games": [
     {
       "date": "1869-11-06",
@@ -24360,6 +24360,171 @@
       "outcome": "retained",
       "new_holder": "Florida",
       "game_id": 401677084
+    },
+    {
+      "date": "2025-08-30",
+      "season": 2025,
+      "week": 1,
+      "season_type": "regular",
+      "holder": "Florida",
+      "opponent": "Long Island University",
+      "home": "Florida",
+      "away": "Long Island University",
+      "score": "55-0",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Florida",
+      "game_id": 401752668
+    },
+    {
+      "date": "2025-09-06",
+      "season": 2025,
+      "week": 2,
+      "season_type": "regular",
+      "holder": "Florida",
+      "opponent": "South Florida",
+      "home": "Florida",
+      "away": "South Florida",
+      "score": "16-18",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "South Florida",
+      "game_id": 401752684
+    },
+    {
+      "date": "2025-09-13",
+      "season": 2025,
+      "week": 3,
+      "season_type": "regular",
+      "holder": "South Florida",
+      "opponent": "Miami",
+      "home": "Miami",
+      "away": "South Florida",
+      "score": "49-12",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "Miami",
+      "game_id": 401754535
+    },
+    {
+      "date": "2025-09-20",
+      "season": 2025,
+      "week": 4,
+      "season_type": "regular",
+      "holder": "Miami",
+      "opponent": "Florida",
+      "home": "Miami",
+      "away": "Florida",
+      "score": "26-7",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Miami",
+      "game_id": 401752709
+    },
+    {
+      "date": "2025-10-04",
+      "season": 2025,
+      "week": 6,
+      "season_type": "regular",
+      "holder": "Miami",
+      "opponent": "Florida State",
+      "home": "Florida State",
+      "away": "Miami",
+      "score": "22-28",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Miami",
+      "game_id": 401754553
+    },
+    {
+      "date": "2025-10-17",
+      "season": 2025,
+      "week": 8,
+      "season_type": "regular",
+      "holder": "Miami",
+      "opponent": "Louisville",
+      "home": "Miami",
+      "away": "Louisville",
+      "score": "21-24",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "Louisville",
+      "game_id": 401754564
+    },
+    {
+      "date": "2025-10-25",
+      "season": 2025,
+      "week": 9,
+      "season_type": "regular",
+      "holder": "Louisville",
+      "opponent": "Boston College",
+      "home": "Louisville",
+      "away": "Boston College",
+      "score": "38-24",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Louisville",
+      "game_id": 401754570
+    },
+    {
+      "date": "2025-11-01",
+      "season": 2025,
+      "week": 10,
+      "season_type": "regular",
+      "holder": "Louisville",
+      "opponent": "Virginia Tech",
+      "home": "Virginia Tech",
+      "away": "Louisville",
+      "score": "16-28",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Louisville",
+      "game_id": 401754580
+    },
+    {
+      "date": "2025-11-08",
+      "season": 2025,
+      "week": 11,
+      "season_type": "regular",
+      "holder": "Louisville",
+      "opponent": "California",
+      "home": "Louisville",
+      "away": "California",
+      "score": "26-29",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "California",
+      "game_id": 401754585
+    },
+    {
+      "date": "2025-11-22",
+      "season": 2025,
+      "week": 13,
+      "season_type": "regular",
+      "holder": "California",
+      "opponent": "Stanford",
+      "home": "Stanford",
+      "away": "California",
+      "score": "31-10",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "Stanford",
+      "game_id": 401754599
+    },
+    {
+      "date": "2025-11-29",
+      "season": 2025,
+      "week": 14,
+      "season_type": "regular",
+      "holder": "Stanford",
+      "opponent": "Notre Dame",
+      "home": "Stanford",
+      "away": "Notre Dame",
+      "score": "20-49",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "Notre Dame",
+      "game_id": 401754614
     }
   ],
   "historical_reigns": [
@@ -27287,13 +27452,67 @@
       "defenses": 0,
       "end_date": "2024-11-23",
       "lost_to": "Florida"
+    },
+    {
+      "team": "Florida",
+      "start_date": "2024-11-23",
+      "won_from": "Ole Miss",
+      "won_score": "24-17",
+      "defenses": 3,
+      "end_date": "2025-09-06",
+      "lost_to": "South Florida"
+    },
+    {
+      "team": "South Florida",
+      "start_date": "2025-09-06",
+      "won_from": "Florida",
+      "won_score": "16-18",
+      "defenses": 0,
+      "end_date": "2025-09-13",
+      "lost_to": "Miami"
+    },
+    {
+      "team": "Miami",
+      "start_date": "2025-09-13",
+      "won_from": "South Florida",
+      "won_score": "49-12",
+      "defenses": 2,
+      "end_date": "2025-10-17",
+      "lost_to": "Louisville"
+    },
+    {
+      "team": "Louisville",
+      "start_date": "2025-10-17",
+      "won_from": "Miami",
+      "won_score": "21-24",
+      "defenses": 2,
+      "end_date": "2025-11-08",
+      "lost_to": "California"
+    },
+    {
+      "team": "California",
+      "start_date": "2025-11-08",
+      "won_from": "Louisville",
+      "won_score": "26-29",
+      "defenses": 0,
+      "end_date": "2025-11-22",
+      "lost_to": "Stanford"
+    },
+    {
+      "team": "Stanford",
+      "start_date": "2025-11-22",
+      "won_from": "California",
+      "won_score": "31-10",
+      "defenses": 0,
+      "end_date": "2025-11-29",
+      "lost_to": "Notre Dame"
     }
   ],
   "open_reign": {
-    "team": "Florida",
-    "start_date": "2024-11-23",
-    "won_from": "Ole Miss",
-    "won_score": "24-17",
-    "defenses": 2
+    "team": "Notre Dame",
+    "start_date": "2025-11-29",
+    "won_from": "Stanford",
+    "won_score": "20-49",
+    "defenses": 0
   }
 }

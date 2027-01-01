@@ -1,5 +1,5 @@
 {
-  "live_start_year": 2025,
+  "live_start_year": 2026,
   "historical_belt_games": [
     {
       "date": "1872-11-16",
@@ -6990,6 +6990,156 @@
       "outcome": "retained",
       "new_holder": "Stetson",
       "game_id": 401638701
+    },
+    {
+      "date": "2025-09-13",
+      "season": 2025,
+      "week": 3,
+      "season_type": "regular",
+      "holder": "Stetson",
+      "opponent": "Chattanooga",
+      "home": "Chattanooga",
+      "away": "Stetson",
+      "score": "63-0",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Stetson",
+      "game_id": 401767529
+    },
+    {
+      "date": "2025-09-20",
+      "season": 2025,
+      "week": 4,
+      "season_type": "regular",
+      "holder": "Stetson",
+      "opponent": "Harvard",
+      "home": "Stetson",
+      "away": "Harvard",
+      "score": "7-59",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Stetson",
+      "game_id": 401767653
+    },
+    {
+      "date": "2025-09-27",
+      "season": 2025,
+      "week": 5,
+      "season_type": "regular",
+      "holder": "Stetson",
+      "opponent": "Dayton",
+      "home": "Dayton",
+      "away": "Stetson",
+      "score": "48-14",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Stetson",
+      "game_id": 401767614
+    },
+    {
+      "date": "2025-10-04",
+      "season": 2025,
+      "week": 6,
+      "season_type": "regular",
+      "holder": "Stetson",
+      "opponent": "Davidson",
+      "home": "Stetson",
+      "away": "Davidson",
+      "score": "35-32",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "Davidson",
+      "game_id": 401767604
+    },
+    {
+      "date": "2025-10-11",
+      "season": 2025,
+      "week": 7,
+      "season_type": "regular",
+      "holder": "Davidson",
+      "opponent": "St. Thomas (MN)",
+      "home": "Davidson",
+      "away": "St. Thomas (MN)",
+      "score": "13-57",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Davidson",
+      "game_id": 401767605
+    },
+    {
+      "date": "2025-10-18",
+      "season": 2025,
+      "week": 8,
+      "season_type": "regular",
+      "holder": "Davidson",
+      "opponent": "Drake",
+      "home": "Drake",
+      "away": "Davidson",
+      "score": "45-0",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Davidson",
+      "game_id": 401767606
+    },
+    {
+      "date": "2025-10-25",
+      "season": 2025,
+      "week": 9,
+      "season_type": "regular",
+      "holder": "Davidson",
+      "opponent": "San Diego",
+      "home": "Davidson",
+      "away": "San Diego",
+      "score": "28-40",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Davidson",
+      "game_id": 401767607
+    },
+    {
+      "date": "2025-11-01",
+      "season": 2025,
+      "week": 10,
+      "season_type": "regular",
+      "holder": "Davidson",
+      "opponent": "Morehead State",
+      "home": "Morehead State",
+      "away": "Davidson",
+      "score": "28-24",
+      "neutral": false,
+      "outcome": "retained",
+      "new_holder": "Davidson",
+      "game_id": 401767608
+    },
+    {
+      "date": "2025-11-08",
+      "season": 2025,
+      "week": 11,
+      "season_type": "regular",
+      "holder": "Davidson",
+      "opponent": "Presbyterian",
+      "home": "Davidson",
+      "away": "Presbyterian",
+      "score": "14-13",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "Presbyterian",
+      "game_id": 401767609
+    },
+    {
+      "date": "2025-11-15",
+      "season": 2025,
+      "week": 12,
+      "season_type": "regular",
+      "holder": "Presbyterian",
+      "opponent": "St. Thomas (MN)",
+      "home": "St. Thomas (MN)",
+      "away": "Presbyterian",
+      "score": "9-23",
+      "neutral": false,
+      "outcome": "changed",
+      "new_holder": "St. Thomas (MN)",
+      "game_id": 401767643
     }
   ],
   "historical_reigns": [
@@ -8199,13 +8349,40 @@
       "defenses": 0,
       "end_date": "2024-09-14",
       "lost_to": "Stetson"
+    },
+    {
+      "team": "Stetson",
+      "start_date": "2024-09-14",
+      "won_from": "Furman",
+      "won_score": "48-7",
+      "defenses": 12,
+      "end_date": "2025-10-04",
+      "lost_to": "Davidson"
+    },
+    {
+      "team": "Davidson",
+      "start_date": "2025-10-04",
+      "won_from": "Stetson",
+      "won_score": "35-32",
+      "defenses": 4,
+      "end_date": "2025-11-08",
+      "lost_to": "Presbyterian"
+    },
+    {
+      "team": "Presbyterian",
+      "start_date": "2025-11-08",
+      "won_from": "Davidson",
+      "won_score": "14-13",
+      "defenses": 0,
+      "end_date": "2025-11-15",
+      "lost_to": "St. Thomas (MN)"
     }
   ],
   "open_reign": {
-    "team": "Stetson",
-    "start_date": "2024-09-14",
-    "won_from": "Furman",
-    "won_score": "48-7",
-    "defenses": 9
+    "team": "St. Thomas (MN)",
+    "start_date": "2025-11-15",
+    "won_from": "Presbyterian",
+    "won_score": "9-23",
+    "defenses": 0
   }
 }
