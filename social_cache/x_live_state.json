@@ -1,20 +1,20 @@
 {
-  "game_key": "BYU|Indiana|2026-12-18",
+  "game_key": "BYU|Georgia|2027-01-01",
   "game": {
-    "id": 401874295,
+    "id": 401874342,
     "team": "BYU",
-    "opponent": "Indiana",
-    "date": "2026-12-18",
-    "raw_date": "2026-12-19T01:00:00.000Z",
-    "neutral": false,
-    "is_home": true,
+    "opponent": "Georgia",
+    "date": "2027-01-01",
+    "raw_date": "2027-01-01T21:00:00.000Z",
+    "neutral": true,
+    "is_home": false,
     "start_time_tbd": false,
-    "venue_name": "LaVell Edwards Stadium"
+    "venue_name": "Mercedes-Benz Stadium"
   },
   "kickoff_posted": true,
   "halftime_posted": false,
-  "final_posted": true,
-  "final_tweet_id": "2134150169989906642",
-  "last_holder_score": 31,
-  "last_opp_score": 21
+  "final_posted": false,
+  "final_tweet_id": null,
+  "last_holder_score": 0,
+  "last_opp_score": 7
 }
